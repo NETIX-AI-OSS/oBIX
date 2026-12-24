@@ -9,7 +9,7 @@ For a tutorial on accessing Niagara data through the oBIX protocol with Python, 
 * make sure Python version >= 3.13
 
 ```bash
-pip install oBIX
+pip install "oBIX @ git+https://github.com/NETIX-AI-OSS/oBIX.git@v1.0"
 ```
 
 
@@ -99,13 +99,11 @@ start_time = datetime.now(tz=timezone(timedelta(hours=8))) - timedelta(minutes=1
 end_time = datetime.now(tz=timezone(timedelta(hours=8)))
 
 # read alarm data from start_time to end_time
-history = client.read_alarms("Station01", "OutDoorTemp", start_time, end_time)
+history = client.read_alarms(start_time, end_time)
 
 # read alarm data from start_time with a limit num
 limit_num = 1
-history = client.read_alarms(
-    "Station01", "OutDoorTemp", start_time=start_time, limit=limit_num
-)
+history = client.read_alarms(start_time=start_time, limit=limit_num)
 ```
 ### 3.3 Monitoring point changes
 ```python
@@ -176,7 +174,7 @@ error like this:
 time data '2019-06-26T08:50:01.059+08:00' does not match from '%Y-%m-%dT%H:%M:%S.%f%z'
 ```
 
-this means your Python version is too low, the minimal version is v3.7.
+this means your Python version is too low, the minimal version is v3.13.
 
 ### 4.3 Error: Illegal double slashes
 
