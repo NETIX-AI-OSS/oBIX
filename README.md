@@ -9,7 +9,7 @@ For a tutorial on accessing Niagara data through the oBIX protocol with Python, 
 * make sure Python version >= 3.13
 
 ```bash
-pip install "oBIX @ git+https://github.com/NETIX-AI-OSS/oBIX.git@v1.0"
+uv add --raw "oBIX @ git+https://github.com/NETIX-AI-OSS/oBIX.git@v1.0"
 ```
 
 
