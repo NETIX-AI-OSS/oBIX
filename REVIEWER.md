@@ -41,6 +41,5 @@ Public (MIT) Python client for the oBIX protocol, used against Niagara stations:
 - The package name `oBIX` and `N999`, and broad `except Exception` blocks (`BLE001`): both ignored on purpose in `pyproject.toml`; the client logs and returns `None` or `False` instead of raising.
 - Existing `verify=False` and `urllib3.disable_warnings()`: Niagara stations commonly use self-signed certificates. Flag only new instances (Q-2).
 - `build-backend = "setuptools.build_meta:__legacy__"` and pinned `setuptools`/`wheel` build requirements.
-- `requirements.txt` lagging `pyproject.toml`; `pyproject.toml` is the source of truth.
 - Name-mangled `__` private methods in `Client`; tests reach them through the mangled names.
 - The cnblogs tutorial link and Chinese-origin naming in `README.md`: upstream history.

@@ -1,9 +1,0 @@
-xmltodict
-requests
-urllib3
-setuptools==84.1.0
-pytz
-events
-apscheduler
-iupdatable
-oBIX
